@@ -1,0 +1,8 @@
+{
+  "name": "Remix: Ade \u0026 Associates Law Portal",
+  "description": "A premium, responsive law firm website featuring a navy and gold palette, professional attorney profiles, and specialized legal services.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
