@@ -64,9 +64,20 @@ export default function AboutSection() {
             <h4 className="text-xl font-serif font-semibold text-navy dark:text-gold">
               Safeguarding Capital. Resolving High-Stakes Conflicts.
             </h4>
-            <p className="text-sm text-gray-600 dark:text-gray-300 leading-relaxed font-sans">
-              Corporate & Litigation Lawyers by Ibukun Ade & Associates represents the gold standard in tailored advocacy. We understand that legal disputes are business challenges. We deploy meticulous research, aggressive representation, and thorough transactional governance to deliver clean victories.
-            </p>
+            <div className="space-y-4 text-sm text-gray-600 dark:text-gray-300 leading-relaxed font-sans">
+              <p>
+                Prime Legal Law Firm is a client-focused legal practice dedicated to providing reliable, strategic, and results-driven legal services for individuals, businesses, and organizations. Built on the principles of integrity, professionalism, and excellence, the firm offers practical legal solutions tailored to each client's unique needs.
+              </p>
+              <p>
+                Our experienced attorneys provide comprehensive legal representation across a wide range of practice areas, including corporate and commercial law, civil litigation, real estate transactions, family law, employment law, contract drafting and review, estate planning, intellectual property, and dispute resolution. Whether guiding clients through complex business matters or advocating for their rights in court, we are committed to delivering exceptional legal counsel with transparency and care.
+              </p>
+              <p>
+                At Prime Legal Law Firm, we believe that every client deserves personalized attention, clear communication, and strong legal advocacy. We take the time to understand your objectives, explain your legal options, and develop effective strategies designed to achieve the best possible outcomes.
+              </p>
+              <p>
+                With a reputation for integrity, meticulous preparation, and unwavering dedication, Prime Legal Law Firm is a trusted legal partner for clients seeking dependable representation and long-term legal support. Our mission is to protect your interests, resolve your legal challenges efficiently, and help you move forward with confidence.
+              </p>
+            </div>
 
             {/* Core Specialties Pills */}
             <div className="space-y-3">

@@ -102,19 +102,19 @@ export const heroSlides: HeroSlide[] = [
     id: 'slide-1',
     image: '/input_file_5.png',
     title: 'Your Goals Are Our Absolute Priority',
-    subtitle: 'We take the time to understand your unique legal needs, delivering tailored legal solutions that guarantee peace of mind.'
+    subtitle: 'Our mission is to protect your interests, resolve your legal challenges efficiently, and help you move forward with confidence.'
   },
   {
     id: 'slide-2',
     image: '/input_file_4.png',
     title: 'Cameroon Liaison office and Corporate Advisory',
-    subtitle: 'Providing world-class legal solutions, regulatory filings, and corporate governance directly from Lagos.'
+    subtitle: 'Our mission is to protect your interests, resolve your legal challenges efficiently, and help you move forward with confidence.'
   },
   {
     id: 'slide-3',
     image: '/input_file_5.png',
     title: 'Tailored Legal Problem Solving',
-    subtitle: 'Spearheaded by Managing Partner Bih Emmaculate, delivering exceptional client representation with unrivaled courtroom performance.'
+    subtitle: 'Our mission is to protect your interests, resolve your legal challenges efficiently, and help you move forward with confidence.'
   }
 ];
 
